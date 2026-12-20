@@ -1,0 +1,28 @@
+# SwiftPM / Xcode
+.build/
+.swiftpm/
+*.xcodeproj
+*.xcworkspace
+*.xcuserstate
+DerivedData/
+
+# Built app bundle & release artifacts
+dist/
+*.air
+*.metallib
+*.dSYM/
+
+# macOS & editor clutter
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & scratch files
+*.log
+scratch/
